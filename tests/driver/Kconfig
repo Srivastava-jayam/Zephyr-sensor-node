@@ -1,0 +1,3 @@
+rsource "../../drivers/bme280/Kconfig"
+
+source "Kconfig.zephyr"

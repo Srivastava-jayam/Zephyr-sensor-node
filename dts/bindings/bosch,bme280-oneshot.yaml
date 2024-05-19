@@ -1,0 +1,5 @@
+description: BME280 temperature, humidity and pressure sensor, single shot mode
+
+compatible: "bosch,bme280-oneshot"
+
+include: [sensor-device.yaml, i2c-device.yaml]

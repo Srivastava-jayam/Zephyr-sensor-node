@@ -1,0 +1,4 @@
+tests:
+  bme280.driver:
+    tags: sensors
+    platform_allow: qemu_cortex_m3

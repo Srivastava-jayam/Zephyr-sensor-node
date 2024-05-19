@@ -1,0 +1,9 @@
+config BME280_ONESHOT
+	bool "BME280 single shot driver"
+	default y
+	depends on SENSOR
+	depends on DT_HAS_BOSCH_BME280_ONESHOT_ENABLED
+	select I2C
+	help
+	  Takes one forced mode reading per fetch. The sensor sleeps in
+	  between.

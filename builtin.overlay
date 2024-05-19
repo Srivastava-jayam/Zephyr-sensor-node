@@ -1,0 +1,3 @@
+&bme280 {
+	compatible = "bosch,bme280";
+};

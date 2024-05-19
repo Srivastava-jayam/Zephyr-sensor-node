@@ -1,0 +1,20 @@
+/ {
+	fake_i2c: i2c@100 {
+		compatible = "zephyr,i2c-emul-controller";
+		reg = <0x100 4>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		clock-frequency = <100000>;
+		status = "okay";
+
+		bme280: bme280@76 {
+			compatible = "bosch,bme280-oneshot";
+			reg = <0x76>;
+		};
+
+		bmp280: bmp280@77 {
+			compatible = "bosch,bme280-oneshot";
+			reg = <0x77>;
+		};
+	};
+};

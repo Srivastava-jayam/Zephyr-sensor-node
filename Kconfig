@@ -1,0 +1,23 @@
+mainmenu "Sensor node"
+
+config SAMPLE_PERIOD_S
+	int "Seconds between readings"
+	default 10
+	range 1 3600
+
+choice
+	prompt "Where readings are sent"
+	default REPORT_UART
+
+config REPORT_UART
+	bool "Serial console"
+
+config REPORT_BLE
+	bool "Bluetooth LE"
+	depends on BT_PERIPHERAL
+
+endchoice
+
+rsource "drivers/bme280/Kconfig"
+
+source "Kconfig.zephyr"
